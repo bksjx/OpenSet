@@ -5,7 +5,7 @@ Add PDF versions of your protocols and reports here.
 - ❗For informed consents and other documents that contain personal information: Add links to a OndeDrive folder and only give access to teachers.   
 ### Definition
 * Benchmarkonderzoek
-  * [Protocol](<reports and protocols/Protocol benchmarkonderzoek.pdf>)
+  * [Protocol](https://ugentbe-my.sharepoint.com/:b:/g/personal/xander_vermeulenkuppens_ugent_be/IQB-BnkyrdkCSrPHjC1xqPwAAVPBl0W5ii54DaP4zyFL9ZI?e=g2yGOe)
   * [Rapport](<reports and protocols/Rapport benchmark.pdf>)
 
 * Interviews
