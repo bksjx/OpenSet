@@ -9,36 +9,6 @@
 Ik kan het wel
 
 ## Samenvatting
-<<<<<<< HEAD
-Max 500 woorden. Beschrijf je project in het kort, waarbij je deze vragen zeker beantwoordt:   
-(in deze samenvatting moet een lezer de essentie meekrijgen van de volledige GitHub zonder deze te moeten lezen)   
-
-- Wat is het probleem? (cfr. 'wie heeft welk probleem?').
-- Hoe heb je dit onderzocht? Hoe zag jouw proces eruit om tot een oplossing te komen? Als je onderzoeksmethoden vermeldt, geef ook altijd de steekproefgrootte mee (vb. *"Op basis van contextual inquiries (N=5) werden nachtelijke patronen en de emotionele beleving onderzocht."*)
-- Wat is/doet/belooft jouw oplossing en hoe lost jouw oplossing het probleem op? Zorg dat een leek begrijpt wat je product is en welke functies het heeft (hoe maakt houw product de value promise waar?).
-- Geannoteerde hero sketches/renders/images, zoals bijvoorbeeld.
-<p align="center">
-  <img src="img/hero_example.png" width="100%">
-</p>
-
-Maak gebruik van bronverwijzingen bij claims die je maakt (vb. een stelling als *"Slaapregressie bij jonge kinderen vormt een terugkerend probleem voor gezinnen."*) ([zie APA stijl](https://www.scribbr.nl/category/apa-stijl/)). Zoals bijvoorbeeld (Thomas & Ritter, 2022) [^1] .    
-
-## Inhoudstafel
-
-1. [Introductie](./docs/introductie.md)
-2. [Methodologie](./docs/methodologie.md)
-3. [Discovery](./docs/discovery.md)
-4. [Definition](./docs/definition.md)
-5. [Conclusie](./docs/conclusie.md)
-6. [Design Requirements](./docs/design_requirements.md)
-7. [Bill of materials](./docs/bom.md)
-8. [Kritische reflectie](./docs/reflectie.md)
-9. [Noot inzake het gebruik van AI](./docs/ai.md)
-10. [Bijlagen](./docs/bijlagen.md)
-11. [Licentie](/docs/licentie.md)
-
- [^1]: Thomas, T., & Ritter, A. (2022). Wandering & sundowning in dementia. _Practical Neurology, 21_(3), 36–44.
-=======
  
 Dit project richt zich op de **sociale drempel in de fitnessomgeving**. Hoewel sporters vaak samen trainen in één ruimte, is het niet altijd vanzelfsprekend om iemand aan te spreken. Sommigen willen graag een praatje slaan, ervaringen uitwisselen of hulp vragen bij een oefening, maar weten niet of de andere persoon daarvoor openstaat.
  
@@ -294,4 +264,3 @@ Alle bronbestanden en onderzoeksrapporten die de basis vormen voor deze reposito
 ---
  
 *Gemaakt met zweet en een gezonde dosis gebruiksgericht onderzoek aan **UGent Campus Kortrijk**.*
->>>>>>> e9a49aeadbf1a6f7cd1526d3092b7dc8889c0e5e
