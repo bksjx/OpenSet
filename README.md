@@ -90,11 +90,12 @@ Om onze ontwerpkeuzes wetenschappelijk te onderbouwen, voerden we een verkennend
 ---
  
 ## Fase 1: Discovery - Verkennende Interviews ($N=7$)
+ 📄 [Protocol](/reports%20and%20protocols/Protocol%20intervieuw.pdf)  📄 [Rapport](/reports%20and%20protocols/Rapport%20intervieuw.pdf) 
  
 We namen 7 semigestructureerde interviews af (ca. 40 minuten per gesprek + optionele conceptbespreking) om persoonlijke ervaringen op de fitnessvloer te begrijpen.
  
 ### Steekproefomschrijving ($N=7$)
- 📄 [Protocol benchmarkonderzoek](https://ugentbe-my.sharepoint.com/:b:/g/personal/xander_vermeulenkuppens_ugent_be/IQB-BnkyrdkCSrPHjC1xqPwAAVPBl0W5ii54DaP4zyFL9ZI?e=g2yGOe)
+ 
 | Voornaam | Leeftijd / Geslacht | Respondenttype | Locatie | Kerninzicht uit het gesprek |
 | :--- | :--- | :--- | :--- | :--- |
 | **Maarten** | M23 | Regelmatige bezoeker | Campus UGent Kortrijk | Traint liever samen (sociale stok achter de deur tijdens examens), gaat alleen om 05u00 om grote groepen te vermijden. Oortjes maken aanspreken lastig. |
