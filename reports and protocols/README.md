@@ -4,3 +4,15 @@ Add PDF versions of your protocols and reports here.
 - ❗Don't share personal information here.   
 - ❗For informed consents and other documents that contain personal information: Add links to a OndeDrive folder and only give access to teachers.   
 ### Definition
+* Benchmarkonderzoek
+  * [Protocol](<reports and protocols/Protocol benchmarkonderzoek.pdf>)
+  * [Rapport](<reports and protocols/Rapport benchmark.pdf>)
+
+* Interviews
+  * [Protocol](<reports and protocols/Protocol intervieuw.pdf>)
+  * [Rapport](<reports and protocols/Rapport intervieuw.pdf>)
+
+* Literatuuronderzoek
+  * [Protocol](<reports and protocols/Protocol literatuuronderzoek.pdf>)
+  * [Rapport](<reports and protocols/Rapport literatuur.pdf>)
+  
